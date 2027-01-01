@@ -1,0 +1,32 @@
+# Compiled binaries
+ServerTrd
+trader
+analyst
+ticker
+
+# Object and build files
+*.o
+*.d
+*.out
+*.a
+*.so
+
+# Runtime logs
+*.log
+
+# Debug and Valgrind artifacts
+core
+core.*
+vgcore.*
+
+# Archives
+*.zip
+*.tar.gz
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
